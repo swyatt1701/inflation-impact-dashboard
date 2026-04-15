@@ -9,7 +9,7 @@ An interactive data dashboard exploring two questions:
    Tracking the real purchasing power of federal and state minimum wages, 1938–2026.
 
 ## Live Dashboard
-[View on Streamlit Community Cloud](#) ← update this link after deployment
+[View on Streamlit Community Cloud](https://inflation-impact-dashboard.streamlit.app/)
 
 ## Key Findings
 - The average real return on savings across the full dataset is just 1.03%, with nearly 30% of all months showing negative real returns.

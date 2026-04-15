@@ -17,12 +17,12 @@ st.set_page_config(
 # Neon enging connection
 engine = create_engine(os.getenv('NEON_URL'))
 
-"""
+
 # locaL machine engine connection
-engine = create_engine(
-    f"postgresql+psycopg2://azazel:{os.getenv('DB_PASSWORD')}@localhost/fed_returns"
-)
-"""
+# engine = create_engine(
+#    f"postgresql+psycopg2://azazel:{os.getenv('DB_PASSWORD')}@localhost/fed_returns"
+# )
+
 @st.cache_data
 def load_savings_data():
     return pd.read_sql("""
